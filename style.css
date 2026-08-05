@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c5aa0;
+    --secondary-color: #1a3a70;
+    --accent-color: #e74c3c;
+    --text-color: #333;
+    --light-bg: #f5f7fa;
+    --border-color: #ddd;
+    --success-color: #27ae60;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    background-color: #f0f2f5;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    max-width: 100px;
+    height: auto;
+    border-radius: 8px;
+    background: white;
+    padding: 10px;
+}
+
+.header-text h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--light-bg);
+    border-bottom: 2px solid var(--primary-color);
+    padding: 0;
+    overflow-x: auto;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-bottom-color: var(--accent-color);
+}
+
+/* Search Section */
+.search-section {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-box {
+    flex: 1;
+    min-width: 250px;
+    padding: 12px 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.search-box:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(44, 90, 160, 0.3);
+}
+
+.btn-download {
+    padding: 12px 20px;
+    background-color: var(--success-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-download:hover {
+    background-color: #229954;
+}
+
+/* Filter Info */
+.filter-info {
+    background-color: var(--light-bg);
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--border-color);
+    font-weight: 500;
+    color: var(--secondary-color);
+}
+
+.filter-info span {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* Table Section */
+.table-section {
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.tariff-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tariff-table thead {
+    background-color: var(--primary-color);
+    color: white;
+    position: sticky;
+    top: 60px;
+    z-index: 50;
+}
+
+.tariff-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s;
+}
+
+.tariff-table th:hover {
+    background-color: var(--secondary-color);
+}
+
+.tariff-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tariff-table tbody tr {
+    transition: background-color 0.2s;
+}
+
+.tariff-table tbody tr:hover {
+    background-color: var(--light-bg);
+}
+
+.tariff-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Department Badge */
+.departemen-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+/* Price Formatting */
+.price {
+    font-weight: 600;
+    color: var(--accent-color);
+    text-align: right;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 3px solid var(--accent-color);
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+.last-updated {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-text h1 {
+        font-size: 1.8em;
+    }
+
+    .subtitle {
+        font-size: 0.95em;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .search-box {
+        min-width: 100%;
+    }
+
+    .btn-download {
+        width: 100%;
+    }
+
+    .tariff-table {
+        font-size: 0.9em;
+    }
+
+    .tariff-table th,
+    .tariff-table td {
+        padding: 10px 8px;
+    }
+
+    .nav-link {
+        padding: 12px 10px;
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-content {
+        flex-direction: column;
+    }
+
+    .header-text h1 {
+        font-size: 1.4em;
+    }
+
+    .navbar {
+        overflow-x: auto;
+    }
+
+    .tariff-table {
+        font-size: 0.8em;
+    }
+
+    .tariff-table th,
+    .tariff-table td {
+        padding: 8px 5px;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--primary-color);
+    font-size: 1.1em;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+}
+
+.empty-state p {
+    font-size: 1.1em;
+    margin: 10px 0;
+}
