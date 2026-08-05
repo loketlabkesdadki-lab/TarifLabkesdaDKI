@@ -1,0 +1,146 @@
+{
+  "title": "TARIF PELAYANAN LABORATORIUM KESEHATAN DAERAH",
+  "lastUpdated": "2026-08-05",
+  "services": [
+    {
+      "nomor": 1,
+      "parameter": "Aceton",
+      "departemen": "BTX",
+      "pribadi": 300000,
+      "swasta": 325000
+    },
+    {
+      "nomor": 2,
+      "parameter": "Benzena (SPMA)",
+      "departemen": "BTX",
+      "pribadi": 300000,
+      "swasta": 325000
+    },
+    {
+      "nomor": 3,
+      "parameter": "Benzena (tt Muconic Acid)",
+      "departemen": "BTX",
+      "pribadi": 300000,
+      "swasta": 325000
+    },
+    {
+      "nomor": 4,
+      "parameter": "Benzena Darah",
+      "departemen": "BTX",
+      "pribadi": 250000,
+      "swasta": 275000
+    },
+    {
+      "nomor": 5,
+      "parameter": "Benzena Urine",
+      "departemen": "BTX",
+      "pribadi": 300000,
+      "swasta": 325000
+    },
+    {
+      "nomor": 34,
+      "parameter": "Doping",
+      "departemen": "Doping",
+      "pribadi": 1750000,
+      "swasta": 1750000
+    },
+    {
+      "nomor": 35,
+      "parameter": "Ag Dengue NS1",
+      "departemen": "Epidemiologi",
+      "pribadi": 100000,
+      "swasta": 100000
+    },
+    {
+      "nomor": 36,
+      "parameter": "Albumin",
+      "departemen": "Epidemiologi",
+      "pribadi": 25000,
+      "swasta": 25000
+    },
+    {
+      "nomor": 37,
+      "parameter": "Anti Chikungunya",
+      "departemen": "Epidemiologi",
+      "pribadi": 125000,
+      "swasta": 125000
+    },
+    {
+      "nomor": 38,
+      "parameter": "Anti CMV Ig G",
+      "departemen": "Epidemiologi",
+      "pribadi": 160000,
+      "swasta": 160000
+    },
+    {
+      "nomor": 135,
+      "parameter": "Uji Halal",
+      "departemen": "Halal",
+      "pribadi": 400000,
+      "swasta": 400000
+    },
+    {
+      "nomor": 136,
+      "parameter": "Air Demineralisata",
+      "departemen": "Kimia Air",
+      "pribadi": 600000,
+      "swasta": 600000
+    },
+    {
+      "nomor": 221,
+      "parameter": "Buthyl Paraben",
+      "departemen": "Kosmetik",
+      "pribadi": 200000,
+      "swasta": 225000
+    },
+    {
+      "nomor": 232,
+      "parameter": "Al (Aluminium)",
+      "departemen": "Logam",
+      "pribadi": 100000,
+      "swasta": 125000
+    },
+    {
+      "nomor": 289,
+      "parameter": "Air Kolam Renang (HPC, E.Coli)",
+      "departemen": "Mikrobiologi",
+      "pribadi": 135000,
+      "swasta": 150000
+    },
+    {
+      "nomor": 328,
+      "parameter": "Methadone Kualitatif",
+      "departemen": "Napza Kualitatif",
+      "pribadi": 35000,
+      "swasta": 55000
+    },
+    {
+      "nomor": 351,
+      "parameter": "Alkohol Urine",
+      "departemen": "Napza Kuantitatif",
+      "pribadi": 300000,
+      "swasta": 350000
+    },
+    {
+      "nomor": 406,
+      "parameter": "Acetat",
+      "departemen": "Obat",
+      "pribadi": 100000,
+      "swasta": 125000
+    },
+    {
+      "nomor": 491,
+      "parameter": "Aflatoksin",
+      "departemen": "OMM",
+      "pribadi": 400000,
+      "swasta": 400000
+    },
+    {
+      "nomor": 547,
+      "parameter": "Vitamin D",
+      "departemen": "Penelitian",
+      "pribadi": 400000,
+      "swasta": 400000
+    }
+  ]
+}
