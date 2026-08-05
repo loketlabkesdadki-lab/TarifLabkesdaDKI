@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Tarif Labkesda DKI Jakarta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <img src="logo.png" alt="Labkesda Logo" class="logo">
+                <div class="header-text">
+                    <h1>Portal Tarif Labkesda DKI Jakarta</h1>
+                    <p class="subtitle">Layanan Laboratorium Kesehatan Daerah</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" onclick="filterByDepartment('')">Semua</a></li>
+                <li><a href="#" class="nav-link" onclick="filterByDepartment('BTX')">BTX</a></li>
+                <li><a href="#" class="nav-link" onclick="filterByDepartment('Epidemiologi')">Epidemiologi</a></li>
+                <li><a href="#" class="nav-link" onclick="filterByDepartment('Kimia Air')">Kimia Air</a></li>
+                <li><a href="#" class="nav-link" onclick="filterByDepartment('Kosmetik')">Kosmetik</a></li>
+                <li><a href="#" class="nav-link" onclick="filterByDepartment('Logam')">Logam</a></li>
+                <li><a href="#" class="nav-link" onclick="filterByDepartment('Mikrobiologi')">Mikrobiologi</a></li>
+            </ul>
+        </nav>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-box" 
+                placeholder="Cari layanan atau parameter..."
+                oninput="searchServices()"
+            >
+            <button class="btn-download" onclick="downloadCSV()">
+                📥 Download CSV
+            </button>
+        </div>
+
+        <!-- Filter Info -->
+        <div class="filter-info">
+            <p>Total Layanan: <span id="totalCount">0</span> | Ditampilkan: <span id="displayCount">0</span></p>
+        </div>
+
+        <!-- Table Section -->
+        <div class="table-section">
+            <table class="tariff-table" id="tariffTable">
+                <thead>
+                    <tr>
+                        <th onclick="sortTable(0)">#</th>
+                        <th onclick="sortTable(1)">Parameter</th>
+                        <th onclick="sortTable(2)">Departemen</th>
+                        <th onclick="sortTable(3)">Pribadi</th>
+                        <th onclick="sortTable(4)">Swasta</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Data akan dimuat di sini -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Laboratorium Kesehatan Daerah DKI Jakarta. All rights reserved.</p>
+            <p class="last-updated">Terakhir diperbarui: <span id="lastUpdate"></span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
